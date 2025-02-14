@@ -1,0 +1,11 @@
+drops {
+  android_build_drop {
+    build_id: "12748947"
+    target: "shusky_kasan"
+    source_file: "zuma-a0-ipop.dtb"
+  }
+  dest_file: "trunk-12748947/kasan/zuma-a0-ipop.dtb"
+  version: "12748947"
+  version_group: "kernel-and-modules"
+  git_project: "device/google/shusky-kernels/6.1"
+}
