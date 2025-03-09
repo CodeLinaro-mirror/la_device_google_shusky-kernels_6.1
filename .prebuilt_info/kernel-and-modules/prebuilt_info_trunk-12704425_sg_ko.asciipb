@@ -1,0 +1,11 @@
+drops {
+  android_build_drop {
+    build_id: "12704425"
+    target: "shusky"
+    source_file: "sg.ko"
+  }
+  dest_file: "trunk-12704425/sg.ko"
+  version: "12704425"
+  version_group: "kernel-and-modules"
+  git_project: "device/google/shusky-kernels/6.1"
+}
