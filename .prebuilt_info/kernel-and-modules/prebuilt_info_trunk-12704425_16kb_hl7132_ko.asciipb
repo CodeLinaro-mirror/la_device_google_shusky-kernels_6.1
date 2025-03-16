@@ -1,0 +1,11 @@
+drops {
+  android_build_drop {
+    build_id: "12704425"
+    target: "shusky_16k"
+    source_file: "hl7132.ko"
+  }
+  dest_file: "trunk-12704425/16kb/hl7132.ko"
+  version: "12704425"
+  version_group: "kernel-and-modules"
+  git_project: "device/google/shusky-kernels/6.1"
+}

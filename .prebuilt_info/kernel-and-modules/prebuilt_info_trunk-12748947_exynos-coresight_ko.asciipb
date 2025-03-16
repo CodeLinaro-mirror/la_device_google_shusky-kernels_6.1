@@ -1,0 +1,11 @@
+drops {
+  android_build_drop {
+    build_id: "12748947"
+    target: "shusky"
+    source_file: "exynos-coresight.ko"
+  }
+  dest_file: "trunk-12748947/exynos-coresight.ko"
+  version: "12748947"
+  version_group: "kernel-and-modules"
+  git_project: "device/google/shusky-kernels/6.1"
+}
